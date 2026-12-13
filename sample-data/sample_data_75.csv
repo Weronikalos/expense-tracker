@@ -1,0 +1,76 @@
+date,store,category,amount,payment_method,is_recurring,is_essential
+2026-07-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-07-01,Costa Coffee,Dining Out,44.24,Card,False,False
+2026-07-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-07-05,MPK,Transport,140.00,BLIK,True,True
+2026-07-08,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-07-15,PGE,Utilities,174.46,Bank Transfer,True,True
+2026-07-19,Uber,Transport,41.23,Card,False,False
+2026-07-19,Decathlon,Shopping,105.22,BLIK,False,False
+2026-07-20,Netflix,Subscriptions,49.00,Card,True,False
+2026-07-22,Allegro,Shopping,244.93,BLIK,False,False
+2026-07-25,Żabka,Groceries,31.77,BLIK,False,True
+2026-07-26,Cinema City,Entertainment,56.73,Card,False,False
+2026-07-26,Lidl,Groceries,101.30,BLIK,False,True
+2026-07-28,Apteka DOZ,Health & Beauty,41.29,Cash,False,True
+2026-07-29,Orlen,Transport,206.47,Card,False,True
+2026-07-29,Starbucks,Dining Out,33.30,Card,False,False
+2026-07-30,IKEA,Home,223.95,Card,False,True
+2026-08-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-08-02,Allegro,Shopping,276.98,BLIK,False,False
+2026-08-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-08-05,MPK,Transport,140.00,BLIK,True,True
+2026-08-08,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-08-11,Pyszne.pl,Dining Out,71.80,BLIK,False,False
+2026-08-11,Zara,Shopping,197.27,Card,False,False
+2026-08-15,PGE,Utilities,153.75,Bank Transfer,True,True
+2026-08-20,Netflix,Subscriptions,49.00,Card,True,False
+2026-08-24,IKEA,Home,224.93,Card,False,True
+2026-08-24,IKEA,Home,84.77,Card,False,True
+2026-08-27,Auchan,Groceries,147.47,Card,False,True
+2026-08-28,Starbucks,Dining Out,47.62,Card,False,False
+2026-08-28,Auchan,Groceries,243.92,Card,False,True
+2026-09-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-09-01,Allegro,Shopping,242.84,BLIK,False,False
+2026-09-02,IKEA,Home,176.27,Card,False,True
+2026-09-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-09-05,MPK,Transport,140.00,BLIK,True,True
+2026-09-06,Decathlon,Shopping,225.76,BLIK,False,False
+2026-09-08,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-09-15,PGE,Utilities,153.82,Bank Transfer,True,True
+2026-09-17,Apteka DOZ,Health & Beauty,29.92,Card,False,True
+2026-09-18,Cinema City,Entertainment,94.74,Card,False,False
+2026-09-19,Cinema City,Entertainment,56.19,BLIK,False,False
+2026-09-20,Netflix,Subscriptions,49.00,Card,True,False
+2026-09-22,Lidl,Groceries,81.34,Card,False,True
+2026-10-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-10-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-10-05,MPK,Transport,140.00,BLIK,True,True
+2026-10-05,Auchan,Groceries,183.85,Card,False,True
+2026-10-08,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-10-10,Zara,Shopping,142.86,Card,False,False
+2026-10-15,PGE,Utilities,158.61,Bank Transfer,True,True
+2026-10-17,Empik,Entertainment,79.16,BLIK,False,False
+2026-10-20,Netflix,Subscriptions,49.00,Card,True,False
+2026-10-21,Decathlon,Shopping,145.78,Card,False,False
+2026-11-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-11-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-11-03,Biedronka,Groceries,60.66,BLIK,False,True
+2026-11-05,MPK,Transport,140.00,BLIK,True,True
+2026-11-07,Żabka,Groceries,38.12,BLIK,False,True
+2026-11-07,Rossmann,Health & Beauty,47.99,Card,False,True
+2026-11-08,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-11-08,Allegro,Shopping,67.27,BLIK,False,False
+2026-11-13,Costa Coffee,Dining Out,44.22,Card,False,False
+2026-11-15,PGE,Utilities,178.90,Bank Transfer,True,True
+2026-11-16,Decathlon,Shopping,234.51,BLIK,False,False
+2026-11-20,Netflix,Subscriptions,49.00,Card,True,False
+2026-11-23,Pizza Hut,Dining Out,78.82,BLIK,False,False
+2026-11-25,Rossmann,Health & Beauty,94.89,Card,False,True
+2026-11-27,Cinema City,Entertainment,61.19,BLIK,False,False
+2026-11-28,Apteka DOZ,Health & Beauty,25.61,Card,False,True
+2026-11-30,Auchan,Groceries,155.41,Card,False,True
+2026-12-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-12-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-12-05,MPK,Transport,140.00,BLIK,True,True
+2026-12-08,Orange,Utilities,79.00,Bank Transfer,True,True

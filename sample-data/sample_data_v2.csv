@@ -1,0 +1,33 @@
+date,store,category,amount,payment_method,is_recurring,is_essential
+2026-10-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-10-02,Biedronka,Groceries,142.50,Card,False,True
+2026-10-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-10-05,Orlen,Transport,195.00,Card,False,True
+2026-10-07,Lidl,Groceries,118.30,BLIK,False,True
+2026-10-10,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-10-12,Costa Coffee,Dining Out,28.50,Card,False,False
+2026-10-15,Rossmann,Health & Beauty,84.90,BLIK,False,True
+2026-10-18,Cinema City,Entertainment,68.00,BLIK,False,False
+2026-10-22,Biedronka,Groceries,96.40,Card,False,True
+2026-10-25,Netflix,Subscriptions,49.00,Card,True,False
+2026-10-28,Zara,Shopping,219.90,Card,False,False
+2026-11-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-11-02,Lidl,Groceries,134.20,Card,False,True
+2026-11-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-11-06,MPK,Transport,140.00,BLIK,True,True
+2026-11-09,PGE,Utilities,165.40,Bank Transfer,True,True
+2026-11-10,Orange,Utilities,79.00,Bank Transfer,True,True
+2026-11-14,Pizza Hut,Dining Out,92.00,BLIK,False,False
+2026-11-17,Biedronka,Groceries,158.75,Card,False,True
+2026-11-20,Empik,Entertainment,74.99,BLIK,False,False
+2026-11-23,Apteka DOZ,Health & Beauty,63.20,Cash,False,True
+2026-11-25,Netflix,Subscriptions,49.00,Card,True,False
+2026-11-29,Orlen,Transport,210.50,Card,False,True
+2026-12-01,Landlord,Rent,2400.00,Bank Transfer,True,True
+2026-12-02,Biedronka,Groceries,164.80,Card,False,True
+2026-12-03,Spotify,Subscriptions,23.99,Card,True,False
+2026-12-05,Lidl,Groceries,129.90,BLIK,False,True
+2026-12-06,Starbucks,Dining Out,34.00,Card,False,False
+2026-12-07,Allegro,Shopping,189.00,BLIK,False,False
+2026-12-08,Rossmann,Health & Beauty,54.60,Cash,False,True
+2026-12-09,Orlen,Transport,185.00,Card,False,True
