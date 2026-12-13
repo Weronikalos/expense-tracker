@@ -1,5 +1,7 @@
 ## Warunki wstępne
 1. Zainstaluj **Docker Desktop**: https://docs.docker.com/desktop/ (upewnij się, że działa w tle przed uruchomieniem poleceń).
+2. Sklonuj repozytorium: `git clone https://github.com/Weronikalos/expense-tracker.git`
+3. Utwórz nową branch: `git checkout -b <dev-twoje_imie>`
 
 ## Instrukcja uruchomienia
 1. Skopiuj lub zmień nazwę pliku `.env.example` na `.env` i ustaw własne wartości (np. zmień hasło do bazy danych).
