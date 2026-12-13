@@ -1,0 +1,59 @@
+services:
+  db: # database service (this name also acts as the hostname on the Docker network)
+    image: postgres:16 # pulls this image from dockerhub
+    container_name: expenses_postgres
+    restart: always
+    environment: # variables injected into the container
+      POSTGRES_USER: admin 
+      POSTGRES_DB: expenses_db
+    env_file: # Loads sensitive variables (such as POSTGRES_PASSWORD) from .env
+      - .env
+    volumes:
+      - db-data:/var/lib/postgresql/data/ # Named volume for persistent PostgreSQL data across restarts
+    ports:
+      - "5432:5432" # Exposes PostgreSQL to the host machine for local/external tools
+    healthcheck: # Polls pg_isready to confirm PostgreSQL accepts connections, not just that the container started
+      test: ["CMD-SHELL", "pg_isready -U admin -d expenses_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend: # FastAPI application service
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: expenses_backend
+    restart: always
+    env_file: # Loads sensitive variables
+      - .env
+    environment:
+      POSTGRES_HOST: db # Overrides default localhost
+      POSTGRES_PORT: 5432 # Explicit default PostgreSQL port inside the container network
+    ports:
+      - "8000:8000" # Maps container port 8000 to host port 8000 for API access
+    healthcheck: # Verifies the HTTP root endpoint responds before marking the service healthy
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/')\""]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    depends_on:
+      db:
+        condition: service_healthy # Delays backend startup until db passes its healthcheck
+
+  frontend: # Streamlit UI service
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: expenses_frontend
+    restart: always
+    environment:
+      # Routes Streamlit requests to the backend container over Docker's network
+      API_URL: http://backend:8000
+    ports:
+      - "8501:8501" # Exposes the Streamlit web interface on port 8501
+    ddepends_on:
+      backend:
+        condition: service_healthy # Delays frontend startup until backend passes its healthcheck
+
+volumes:
+  db-data: # Saves database data on disk so it is not lost when containers restart or stop

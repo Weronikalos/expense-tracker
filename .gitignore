@@ -1,0 +1,6 @@
+.env
+db-data
+.venv
+backend/.venv
+backend/uv.lock
+.vscode
